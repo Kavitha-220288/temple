@@ -1,0 +1,479 @@
+[
+  {
+    "id": "kedarnath",
+    "name": "Kedarnath Temple",
+    "state": "Uttarakhand",
+    "city": "Kedarnath",
+    "deity": "Shiva",
+    "religion": "Hinduism",
+    "image": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&q=80&w=800",
+    "history": "Kedarnath Temple, dedicated to Lord Shiva, is one of the most sacred pilgrimage sites in India. Historically, it is believed to have been originally constructed by the Pandavas of the Mahabharata epic to seek forgiveness from Lord Shiva. In the 8th century CE, the great philosopher Adi Shankara rebuilt the structure next to the ancient site. Located in the majestic Himalayas at 3,583 meters above sea level, it survived the devastating 2013 floods, standing as a marvel of ancient architecture made of massive grey stone slabs.",
+    "significance": "One of the 12 Jyotirlingas, Kedarnath is the highest and most remote of the Char Dham temples. It represents the hump of Shiva, who took the form of a bull to elude the Pandavas.",
+    "famousPrasad": "Bael fruit offerings, Dry fruits, Panchamrit, Holy Ganges water.",
+    "famousCrafts": "Handmade woolen shawls, carved wooden shrines, traditional copper plates.",
+    "famousCuisine": "Traditional Garhwali food (Aloo Ke Gutke, Mandua Roti, Chainsoo lentils).",
+    "rituals": [
+      { "name": "Maha Abhishek Pooja", "time": "4:00 AM - 7:00 AM", "description": "Special morning ritual performed inside the sanctum with milk, ghee, and honey." },
+      { "name": "Shringar Darshan", "time": "6:00 PM - 7:30 PM", "description": "The deity is beautifully decorated with flowers, ornaments, and sandalwood paste." },
+      { "name": "Shayan Aarti", "time": "7:30 PM - 8:30 PM", "description": "The closing prayer before the temple doors shut for the night." }
+    ],
+    "darshanTimings": {
+      "morning": "6:00 AM - 3:00 PM",
+      "evening": "5:00 PM - 8:30 PM",
+      "note": "The temple closes in winter (November to April) due to heavy snowfall."
+    },
+    "festivals": [
+      { "name": "Maha Shivaratri", "date": "February/March", "description": "Grand celebrations with thousands of devotees chanting under freezing skies." },
+      { "name": "Badri-Kedar Festival", "date": "June", "description": "An 8-day cultural festival showcasing Uttarakhand's heritage." }
+    ],
+    "dressCode": "Decent, warm clothing is highly recommended due to high altitude. Shorts and revealing attire are prohibited.",
+    "safetyRules": [
+      "Obtain a mandatory biometric registration before trekking.",
+      "Check weather and route updates; carry basic medical kits.",
+      "Do not take photographs inside the inner sanctum."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-1372-252227",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3420.3164998772396!2d79.06437647610086!3d30.735235374584285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3909d7c000000001%3A0xe543c748c9df1fb8!2sKedarnath%20Temple!5e0!3m2!1sen!2sin!4v1716800000000!5m2!1sen!2sin",
+    "youtubeId": "tG-K4fS-sD8",
+    "mantra": {
+      "text": "Om Tryambakam Yajamahe Sugandhim Pushti-Vardhanam | Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat ||",
+      "translation": "We worship the three-eyed Lord Shiva, who is fragrant and who nourishes all. Just as a ripe cucumber is freed from its bondage to the vine, may He liberate us from death to immortality.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["GMVN Kedarnath Tourist Bungalow", "Kedar River Retreat", "Punjab Sind Awas"],
+      "transport": ["Helicopter Service from Phata/Guptkashi", "Pony/Dandi services from Gaurikund", "Local trekking guide associations"]
+    }
+  },
+  {
+    "id": "meenakshi",
+    "name": "Meenakshi Amman Temple",
+    "state": "Tamil Nadu",
+    "city": "Madurai",
+    "deity": "Shakti",
+    "religion": "Hinduism",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&q=80&w=800",
+    "history": "Meenakshi Amman Temple is a historic Hindu temple located on the southern bank of the Vaigai River in Madurai, Tamil Nadu. It is dedicated to Goddess Meenakshi (a form of Parvati) and her consort Sundareswarar (a form of Shiva). The current structure was reconstructed during the Nayak dynasty in the 16th and 17th centuries, though its roots go back to antiquity. It is renowned for its 14 towering gopurams (gateway towers), covered in thousands of colorful stone sculptures of deities, demons, and animals.",
+    "significance": "A masterpiece of Dravidian architecture, this temple represents the center of Madurai city. The main deity, Meenakshi, holds a parrot and represents fertility and sovereign power.",
+    "famousPrasad": "Laddu, Puliyodharai (Tamarind Rice), Pongal, Jasmine flowers.",
+    "famousCrafts": "Sungudi Sarees, bronze icons, Madurai brass lamps, wooden models of the Gopuram.",
+    "famousCuisine": "Madurai Jigarthanda drink, Paruthi Paal, Idli with spicy chutneys, Bun Parotta.",
+    "rituals": [
+      { "name": "Thiruvanandal Pooja (Palliyarai)", "time": "5:00 AM - 6:00 AM", "description": "The symbolic ritual carrying the image of Lord Sundareswarar to the chamber of Goddess Meenakshi." },
+      { "name": "Uchikala Pooja", "time": "11:00 AM - 12:00 PM", "description": "Mid-day offering and prayers to both deities." },
+      { "name": "Ardhajama Pooja", "time": "9:00 PM - 10:00 PM", "description": "Night closing ritual with sacred hymns and offerings." }
+    ],
+    "darshanTimings": {
+      "morning": "5:00 AM - 12:30 PM",
+      "evening": "4:00 PM - 10:00 PM",
+      "note": "Special queue tickets are available online or at the counter."
+    },
+    "festivals": [
+      { "name": "Chithirai Festival", "date": "April/May", "description": "A 10-day grand festival depicting the celestial wedding of Goddess Meenakshi and Lord Sundareswarar." },
+      { "name": "Navarathri", "date": "September/October", "description": "The temple is illuminated, displaying traditional Kolu doll arrangements." }
+    ],
+    "dressCode": "Strict traditional wear. Men must wear dhoti/pyjamas with shirts or upper cloth. Women must wear sarees, half-sarees, or churidars with dupatta. Jeans, leggings, and shorts are not allowed.",
+    "safetyRules": [
+      "Mobile phones and cameras are strictly banned inside the temple.",
+      "Strict queue discipline must be followed.",
+      "Plastic bags and external food items are not permitted."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-452-2344360",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.1264875323984!2d78.11718047587788!3d9.919799274291197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c59a0f75727b%3A0xea5f4f89d380f2d!2sArulmigu%20Meenakshi%20Amman%20Temple!5e0!3m2!1sen!2sin!4v1716800000001!5m2!1sen!2sin",
+    "youtubeId": "zXn_2w0467g",
+    "mantra": {
+      "text": "Sarva Mangala Mangalye Shive Sarvartha Sadhike | Sharanye Tryambake Gauri Narayani Namostute ||",
+      "translation": "Auspiciousness of all auspiciousness, the consort of Shiva, who fulfills all objectives. We take refuge in the three-eyed Gauri, salutations to Narayani.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["Heritage Madurai", "The Gateway Hotel Pasumalai", "Hotel Supreme"],
+      "transport": ["Madurai Junction Railway Station (2 km away)", "Madurai Airport (12 km away)", "Local auto-rickshaws and app-cabs"]
+    }
+  },
+  {
+    "id": "kashivishwanath",
+    "name": "Kashi Vishwanath Temple",
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "deity": "Shiva",
+    "religion": "Hinduism",
+    "image": "https://images.unsplash.com/photo-1627664813831-268db4c687fd?auto=format&fit=crop&q=80&w=800",
+    "history": "Standing on the western bank of the holy river Ganga in Varanasi, Uttar Pradesh, Kashi Vishwanath is one of the most famous Hindu temples. It has been destroyed and rebuilt multiple times throughout history; the current structure was constructed by the Maratha monarch Ahilyabai Holkar of Indore in 1780. In 1835, Maharaja Ranjit Singh of Punjab donated 1,000 kg of pure gold to plate the temple's dome. Recently, the Kashi Vishwanath Corridor project has expanded the campus, linking the temple directly to the Ganga Ghats.",
+    "significance": "A visit to the temple and a dip in the river Ganga is believed to lead to Moksha (liberation). The deity is worshipped as Vishveshvara, meaning Ruler of the Universe.",
+    "famousPrasad": "Lal Peda (milk sweet), dry fruits, Ganges holy water, Bael leaves.",
+    "famousCrafts": "Banarasi Silk Sarees, wooden toys, clay potteries, brass handicrafts.",
+    "famousCuisine": "Varanasi Tamatar Chaat, Kachori Sabzi, Banarasi Paan, Malaiyo (winter sweet milk).",
+    "rituals": [
+      { "name": "Mangala Aarti", "time": "3:00 AM - 4:00 AM", "description": "Highly auspicious pre-dawn ritual welcoming the deity." },
+      { "name": "Bhog Aarti", "time": "11:15 AM - 12:20 PM", "description": "Offering mid-day meals and prayers to Lord Shiva." },
+      { "name": "Saptarishi Aarti", "time": "7:00 PM - 8:30 PM", "description": "A grand ritual performed by seven priests representing the ancient seven sages." }
+    ],
+    "darshanTimings": {
+      "morning": "4:00 AM - 11:00 AM",
+      "evening": "12:00 PM - 11:00 PM",
+      "note": "General public entry is free, but special ticket counters assist in faster queue movement."
+    },
+    "festivals": [
+      { "name": "Maha Shivaratri", "date": "February/March", "description": "A massive wedding procession (Shobha Yatra) is taken out throughout Varanasi." },
+      { "name": "Dev Deepawali", "date": "November (Kartik Poornima)", "description": "All Ganga Ghats and the temple complex are illuminated with millions of earthen lamps." }
+    ],
+    "dressCode": "Traditional or respectful modest clothing. For special Sparsh Darshan (touching the Shivling), men must wear dhoti-kurta and women must wear sarees.",
+    "safetyRules": [
+      "Electronic items, belts, and leather items are banned inside the security perimeter.",
+      "Lockers are provided by police check-points outside the corridor.",
+      "Keep safety ID cards handy."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-542-2392685",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.812239460295!2d83.00845347600868!3d25.310515177636187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398e2e22c83d6333%3A0xc4eb78d91f24d775!2sKashi%20Vishwanath%20Temple!5e0!3m2!1sen!2sin!4v1716800000002!5m2!1sen!2sin",
+    "youtubeId": "hXy-D1e2tV8",
+    "mantra": {
+      "text": "Namah Shivaya Shubham Shubham Kuru Kuru Shivaya Namah Om",
+      "translation": "Salutations to Shiva, grant us auspiciousness and well-being, salutations to Shiva.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["BrijRama Palace Heritage Hotel", "Alka Hotel", "Taj Ganges Varanasi"],
+      "transport": ["Varanasi Junction Railway Station (4 km)", "Lal Bahadur Shastri Airport (24 km)", "Boat services along Ganga river ghats"]
+    }
+  },
+  {
+    "id": "tirupati",
+    "name": "Sri Venkateswara Swamy Temple",
+    "state": "Andhra Pradesh",
+    "city": "Tirupati",
+    "deity": "Vishnu",
+    "religion": "Hinduism",
+    "image": "https://images.unsplash.com/photo-1601823984263-b87b59798b70?auto=format&fit=crop&q=80&w=800",
+    "history": "Perched on the Saptagiri (seven hills) of Tirumala in Andhra Pradesh, Sri Venkateswara Temple is dedicated to Lord Venkateswara, an incarnation of Vishnu. The temple was built starting around 300 CE, with patronage from Pallavas, Cholas, and the Vijayanagara Empire, particularly King Krishnadevaraya. It is renowned as one of the richest temples in the world due to the humongous volume of donations from pilgrims.",
+    "significance": "Known as the Temple of Seven Hills, it is considered the Kaliyuga Vaikuntha (the abode of Lord Vishnu on Earth during the dark age). Devotees tonsure their hair as an offering of humility.",
+    "famousPrasad": "Tirupati Laddu (Srivari Laddu), Vada, Pulihora, Pongal.",
+    "famousCrafts": "Kondapalli toys, wood carvings of deities, Kalamkari art paintings, brass icons.",
+    "famousCuisine": "Andhra Thali meals, Gongura Pachadi, Pesarattu dosa, Ragi Sangati.",
+    "rituals": [
+      { "name": "Suprabhata Seva", "time": "3:00 AM - 4:00 AM", "description": "Early morning hymns sung to wake the Lord." },
+      { "name": "Kalyanotsavam", "time": "12:00 PM - 1:00 PM", "description": "The celestial wedding ritual performed for the deity's processional idols." },
+      { "name": "Ekanta Seva", "time": "1:30 AM", "description": "The final ritual before putting the Lord to sleep, singing lullabies." }
+    ],
+    "darshanTimings": {
+      "morning": "6:00 AM - 1:00 PM",
+      "evening": "2:00 PM - 12:00 AM",
+      "note": "We recommend booking Special Entry Darshan online weeks in advance."
+    },
+    "festivals": [
+      { "name": "Srivari Brahmotsavam", "date": "September/October", "description": "A spectacular nine-day festival drawing millions of pilgrims as the Lord rides different vehicles (Vahanams)." },
+      { "name": "Vaikuntha Ekadashi", "date": "December/January", "description": "The opening of the special northern gate of heaven for circumambulation." }
+    ],
+    "dressCode": "Dhoti or Kurta-Pyjama for men. Saree, half-saree, or Punjabi dress with dupatta for women. T-shirts, jeans, and western clothes are strictly banned.",
+    "safetyRules": [
+      "Carry physical identity proof used during ticket booking.",
+      "Electronic items, luggage, and tobacco are strictly prohibited on the hills.",
+      "Footwear must be deposited at free counters before entering the main queues."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-877-2277777",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.812239460295!2d79.34845347600868!3d13.680515177636187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4f4e7c00000001%3A0xe543c748c9df1fb8!2sSri%20Venkateswara%20Swamy%20Temple!5e0!3m2!1sen!2sin!4v1716800000003!5m2!1sen!2sin",
+    "youtubeId": "WlywO7wD3n0",
+    "mantra": {
+      "text": "Om Namo Venkateshaya | Namo Devaya, Vishnupaday, Kalyanamurtaye Namaha",
+      "translation": "Om, salutations to Venkatesha, the Lord of all Gods, who resides in the abode of Vishnu, and who has an auspicious form.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["Srinivasam Amenities Complex", "Fortune Select Grand Ridge", "Marasa Sarovar Premiere"],
+      "transport": ["Tirupati Main Railway Station (15 km down the hill)", "Tirupati Airport (Renigunta, 35 km away)", "TTD free buses linking hills and down-town"]
+    }
+  },
+  {
+    "id": "siddhivinayak",
+    "name": "Shree Siddhivinayak Temple",
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "deity": "Ganesha",
+    "religion": "Hinduism",
+    "image": "https://images.unsplash.com/photo-1567591974574-e85263d4727d?auto=format&fit=crop&q=80&w=800",
+    "history": "Shree Siddhivinayak Ganapati Mandir is a temple dedicated to Lord Ganesha, located in Prabhadevi, Mumbai. It was originally built by Laxman Vithu and Deubai Patil on November 19, 1801. Although it started as a small brick structure, it has evolved into a magnificent multi-story gold-plated temple, attracting film stars, politicians, and millions of devotees weekly. The temple's inner dome is gold-plated, and the idol of Ganesha is carved out of a single black stone.",
+    "significance": "Worshipped as 'Siddhivinayak' (Ganesha who grants your wishes). The trunk of the deity turns to the right, which represents high active power and requires strict rituals.",
+    "famousPrasad": "Modak (steemed sweet dumplings), coconut, marigold flower garlands, laddoos.",
+    "famousCrafts": "Traditional leather crafts, local shell art, Maharashtrian Kolhapuri sandals.",
+    "famousCuisine": "Vada Pav, Misal Pav, Puran Poli, Bhel Puri, Bombay sandwich.",
+    "rituals": [
+      { "name": "Kakad Aarti", "time": "5:30 AM - 6:00 AM", "description": "Morning awakening prayers and offerings." },
+      { "name": "Naivedya & Bhog Aarti", "time": "12:00 PM - 12:30 PM", "description": "Offering food to Lord Ganesha followed by mid-day aarti." },
+      { "name": "Shej Aarti", "time": "10:00 PM", "description": "The final bedtime ritual and closing prayers." }
+    ],
+    "darshanTimings": {
+      "morning": "5:30 AM - 12:00 PM",
+      "evening": "12:30 PM - 10:00 PM",
+      "note": "Tuesdays are extremely crowded, with lines lasting up to 4-5 hours."
+    },
+    "festivals": [
+      { "name": "Ganesh Chaturthi", "date": "August/September", "description": "A 10-day grand festival where lakhs of people stand in line to seek blessings." },
+      { "name": "Angarki Sankashti Chaturthi", "date": "Varies", "description": "A highly auspicious day occurring once in a few months, drawing half a million pilgrims." }
+    ],
+    "dressCode": "Decent, modest clothing. Sleeveless tops, short skirts, and shorts are strictly prohibited.",
+    "safetyRules": [
+      "Security checkpoints include bag scanners; avoid carrying big luggage.",
+      "Photography of the deity is not allowed.",
+      "Keep children close due to heavy crowds."
+    ],
+    "lockerAvailable": false,
+    "shoeStand": true,
+    "helpline": "+91-22-24373626",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.812239460295!2d72.83045347600868!3d19.017515177636187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ced000000001%3A0xe543c748c9df1fb8!2sShree%20Siddhivinayak%20Ganapati%20Temple!5e0!3m2!1sen!2sin!4v1716800000004!5m2!1sen!2sin",
+    "youtubeId": "b1o4WkL7G3E",
+    "mantra": {
+      "text": "Om Gan Ganapataye Namo Namah | Shree Siddhivinayak Namo Namah | Ashta Vinayak Namo Namah | Ganapati Bappa Moraya ||",
+      "translation": "Salutations to Lord Ganesha, salutations to Siddhivinayak, salutations to Ashta Vinayak, Lord Ganesha, please bless us.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["ITC Grand Central", "The Taj Mahal Palace (10 km)", "Hotel Parklane"],
+      "transport": ["Dadar Railway Station (2 km)", "Chhatrapati Shivaji Maharaj Airport (12 km)", "Local double-decker BEST buses and taxis"]
+    }
+  },
+  {
+    "id": "goldentemple",
+    "name": "Harmandir Sahib (Golden Temple)",
+    "state": "Punjab",
+    "city": "Amritsar",
+    "deity": "Guru Granth Sahib",
+    "religion": "Sikhism",
+    "image": "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&q=80&w=800",
+    "history": "Sri Harmandir Sahib, also known as the Golden Temple, is the spiritual home of the Sikh faith. The foundation stone was laid in 1589 by the Sufi saint Hazrat Mian Mir of Lahore, symbolising religious harmony. The temple is built around a man-made pool (sarovar) that was completed by Guru Ram Das in 1577. In 1830, Maharaja Ranjit Singh gilded the outer walls of the temple with pure gold leaf. The Guru Ka Langar inside serves free vegetarian meals to over 100,000 visitors every single day, regardless of caste, creed, or background.",
+    "significance": "A symbol of brotherhood and equality. It features four entrances in all four directions, demonstrating that people from all parts of the world are equally welcome.",
+    "famousPrasad": "Kada Prasad (warm sweet wheat halwa), Langar meal.",
+    "famousCrafts": "Phulkari embroidery dupattas, Juttis (traditional shoes), Kirpans, brass and wooden handicrafts.",
+    "famousCuisine": "Amritsari Kulcha with Chole, Sweet Lassi, Dal Makhani at Kesar Da Dhaba.",
+    "rituals": [
+      { "name": "Prakash Purab (Kiwar Opening)", "time": "2:30 AM - 3:00 AM", "description": "The Guru Granth Sahib is carried in a golden palanquin from the Siri Akal Takht to the sanctum." },
+      { "name": "Shabad Kirtan", "time": "Ongoing", "description": "Continuous singing of hymns from scriptures with classical instruments." },
+      { "name": "Sukhasan Ceremony", "time": "10:00 PM - 10:30 PM", "description": "The holy book is reverently closed and carried back to the Akal Takht for the night." }
+    ],
+    "darshanTimings": {
+      "morning": "3:00 AM - 10:00 PM",
+      "evening": "Always open for peaceful contemplation",
+      "note": "The complex is open 24 hours a day."
+    },
+    "festivals": [
+      { "name": "Vaisakhi", "date": "April 13/14", "description": "Celebration of the birth of Khalsa in 1699 with grand processions." },
+      { "name": "Gurpurab", "date": "November", "description": "Guru Nanak Dev Ji's birthday, featuring stunning fireworks and lighting up of the sarovar." }
+    ],
+    "dressCode": "Everyone must cover their head with a scarf or bandana (available free at entry). Shoes and socks must be deposited, and feet must be washed in the shallow pool before entering. Modest attire is required.",
+    "safetyRules": [
+      "Photography of the sanctum sanctorum is forbidden; pictures around the sarovar are allowed.",
+      "Do not smoke, consume alcohol, or carry meat into the complex.",
+      "Maintain quiet and respectful silence."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-183-2553957",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3396.9696966144186!2d74.87383617610086!3d31.620235374584285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391964aa57c00001%3A0xe543c748c9df1fb8!2sHarmandir%20Sahib!5e0!3m2!1sen!2sin!4v1716800000005!5m2!1sen!2sin",
+    "youtubeId": "tG-K4fS-sD8",
+    "mantra": {
+      "text": "Ek Onkar Satnam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad ||",
+      "translation": "God is One. His Name is Truth. He is the Creator. Fearless. Without Enmity. Immortal and Unborn. Self-illumined. By the Guru's Grace.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["Sada Pind Resort", "Hyatt Regency Amritsar", "Taj Swarna Amritsar"],
+      "transport": ["Amritsar Junction Railway Station (3 km)", "Sri Guru Ram Dass Jee International Airport (12 km)", "Free shuttle buses from railway station"]
+    }
+  },
+  {
+    "id": "mahabodhi",
+    "name": "Mahabodhi Temple",
+    "state": "Bihar",
+    "city": "Bodh Gaya",
+    "deity": "Gautama Buddha",
+    "religion": "Buddhism",
+    "image": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&q=80&w=800",
+    "history": "The Mahabodhi Temple is a UNESCO World Heritage Site in Bodh Gaya, Bihar, marking the location where Siddhartha Gautama attained supreme enlightenment (Bodhi) under a sacred fig tree around 528 BCE. The emperor Ashoka visited Bodh Gaya in 250 BCE and built a small shrine here. The current magnificent brick structure rises to 55 meters and was constructed during the late Gupta Empire in the 5th-6th centuries CE. Over the centuries, pilgrims from Sri Lanka, Tibet, and East Asia have visited, restoring and maintaining the campus.",
+    "significance": "The most sacred pilgrimage site for Buddhists worldwide. The direct descendant of the original Bodhi Tree stands behind the main temple structure.",
+    "famousPrasad": "Bodhi tree leaves (symbolic), Kheer (milk pudding), local honey, prayer threads.",
+    "famousCrafts": "Stone carvings of Buddha, sandalwood beads, thangka paintings, meditation mats.",
+    "famousCuisine": "Traditional Bihari Litti Chokha, Khaja (sweet pastry), Sattu paratha, Gaya Tilkut.",
+    "rituals": [
+      { "name": "Morning chanting and meditation", "time": "5:30 AM - 7:00 AM", "description": "Sutra chants by monks of various Buddhist traditions under the Bodhi Tree." },
+      { "name": "Offering of Kheer", "time": "11:00 AM", "description": "Daily food offering inside the inner sanctum commemorating Sujata's offering to Buddha." },
+      { "name": "Evening candle lighting and prayers", "time": "6:00 PM - 7:30 PM", "description": "Devotees light thousands of butter lamps around the temple compound." }
+    ],
+    "darshanTimings": {
+      "morning": "5:00 AM - 12:00 PM",
+      "evening": "2:00 PM - 9:00 PM",
+      "note": "Entry is free for all visitors."
+    },
+    "festivals": [
+      { "name": "Buddha Purnima", "date": "May (Vesak)", "description": "Commemorates the birth, enlightenment, and passing of Gautama Buddha with colorful processions." },
+      { "name": "Kagyu Monlam Chenmo", "date": "December/January", "description": "A grand assembly of Tibetan Buddhist monks chanting for world peace." }
+    ],
+    "dressCode": "Respectful, modest clothing that covers shoulders and knees. Footwear must be left outside the temple perimeter.",
+    "safetyRules": [
+      "Mobile phones, smartwatches, and cameras are completely prohibited inside. Locker services are available at the entrance.",
+      "Maintain strict silence and peace in the meditation areas.",
+      "Do not climb or touch the sacred ruins."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-631-2200702",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3623.1264875323984!2d84.99118047587788!3d24.695799274291197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f32c0000000001%3A0xea5f4f89d380f2d!2sMahabodhi%20Temple!5e0!3m2!1sen!2sin!4v1716800000006!5m2!1sen!2sin",
+    "youtubeId": "zXn_2w0467g",
+    "mantra": {
+      "text": "Buddham Saranam Gacchami | Dhammam Saranam Gacchami | Sangham Saranam Gacchami ||",
+      "translation": "I take refuge in the Buddha. I take refuge in the Dharma (teachings). I take refuge in the Sangha (community).",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["Bodhgaya Regency Hotel", "Hotel Buddha International", "Royal Residency"],
+      "transport": ["Gaya Junction Railway Station (13 km away)", "Gaya Airport (8 km away)", "Local e-rickshaws and cycle-rickshaws"]
+    }
+  },
+  {
+    "id": "dilwara",
+    "name": "Dilwara Jain Temples",
+    "state": "Rajasthan",
+    "city": "Mount Abu",
+    "deity": "Lord Adinath",
+    "religion": "Jainism",
+    "image": "https://images.unsplash.com/photo-1545232979-8bf34eb9757b?auto=format&fit=crop&q=80&w=800",
+    "history": "Located near Mount Abu, Rajasthan's only hill station, the Dilwara Jain Temples are a group of five legendary structures built between the 11th and 13th centuries CE. Designed by Vimal Shah and Vastupal-Tejpal, these temples are world-famous for their incredible architectural detail and breathtaking marble stone carvings. Every pillar, ceiling, door, and wall is intricately carved with celestial beings, musicians, and traditional scripts. They represent the pinnacle of ancient Indian marble masonry, and were hauled up the steep hills using thousands of elephants.",
+    "significance": "A major pilgrimage site for Jains. Built purely out of white marble, it exhibits five distinct temples dedicated to different Jain Tirthankaras (saints).",
+    "famousPrasad": "Dry fruits, mishri (sugar candy), traditional Jain sweets (no root vegetables).",
+    "famousCrafts": "Rajasthani miniature paintings, handmade marble artifacts, embroidered quilts, silver jewelry.",
+    "famousCuisine": "Mount Abu Rabdi sweet, Rajasthani Dal Baati Churma, Ker Sangri, Gatte ki Sabzi.",
+    "rituals": [
+      { "name": "Dev Darshan and Pooja", "time": "6:00 AM - 10:00 AM", "description": "Daily morning worship of the Tirthankaras by Jain devotees dressed in clean traditional clothing." },
+      { "name": "Aarti and lamps lighting", "time": "6:30 PM - 7:30 PM", "description": "Evening ritual lighting earthen lamps while chanting hymns." }
+    ],
+    "darshanTimings": {
+      "morning": "6:00 AM - 12:00 PM (For Jain devotees only)",
+      "evening": "12:00 PM - 5:00 PM (For general tourists)",
+      "note": "Entry is free, but check timing strictly."
+    },
+    "festivals": [
+      { "name": "Mahavir Janma Kalyanak", "date": "April", "description": "Birth anniversary of Lord Mahavira celebrated with prayers and scripture reading." },
+      { "name": "Paryushan Parva", "date": "August/September", "description": "An 8-day festival of spiritual fasting, meditation, and seeking forgiveness." }
+    ],
+    "dressCode": "Strict modest dress code. Leather items (belts, wallets, bags) are prohibited inside. Photography is strictly banned inside the complex.",
+    "safetyRules": [
+      "Carry zero leather accessories; deposit them at the locker room.",
+      "Observe quietness and respect; do not touch the ancient marble carvings.",
+      "Footwear must be left at the shoe stand."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-2974-238424",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.812239460295!2d72.72045347600868!3d24.610515177636187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395d000000000001%3A0xc4eb78d91f24d775!2sDilwara%20Temples!5e0!3m2!1sen!2sin!4v1716800000007!5m2!1sen!2sin",
+    "youtubeId": "WlywO7wD3n0",
+    "mantra": {
+      "text": "Namokar Mantra: Namo Arihantanam | Namo Siddhanam | Namo Ayariyanam | Namo Uvajjhayanam | Namo Loe Savva Sahunam ||",
+      "translation": "I bow to the Arihants (destroyers of inner enemies). I bow to the Siddhas (liberated souls). I bow to the Acharyas (spiritual guides). I bow to the Upadhyayas (teachers). I bow to all the Saints in the universe.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["Cama Rajputana Club Resort", "Hotel Hillock", "Sterling Mount Abu"],
+      "transport": ["Abu Road Railway Station (28 km away)", "Udaipur Airport (170 km away)", "Local shared jeeps and private taxis"]
+    }
+  },
+  {
+    "id": "konark",
+    "name": "Konark Sun Temple",
+    "state": "Odisha",
+    "city": "Konark",
+    "deity": "Surya",
+    "religion": "Hinduism",
+    "image": "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&q=80&w=800",
+    "history": "The Konark Sun Temple is a 13th-century CE Sun Temple in Konark, Odisha, built by King Narasimhadeva I of the Eastern Ganga Dynasty in 1250 CE. Shaped like a colossal chariot with 24 beautifully carved stone wheels pulled by seven horses, it represents the sun god Surya driving across the heavens. The temple was built using Khondalite rocks and designed such that the first rays of the morning sun would illuminate the main deity in the inner sanctum. It is a UNESCO World Heritage Site and is celebrated for its majestic stone architecture and detailed erotic sculptures.",
+    "significance": "A masterpiece of Kalinga architecture. The 24 wheels serve as precise sundials, indicating the exact time of the day based on the shadow of the spokes.",
+    "famousPrasad": "Dry sweets, sugar drops, local coconut water.",
+    "famousCrafts": "Stone wheel replicas, Patachitra painting scrolls, Pipili applique work, Sambalpuri handloom sarees.",
+    "famousCuisine": "Chenapoda (burnt cheese dessert), Dalma (lentils and vegetables), Odia Thali, Rasabali sweet.",
+    "rituals": [
+      { "name": "Suryanamaskar and morning prayers", "time": "6:00 AM", "description": "Morning prayers honoring the Sun God at sunrise." },
+      { "name": "Light & Sound Show", "time": "7:00 PM - 8:30 PM", "description": "Evening laser display explaining the temple's history and legends (in English, Odia, Hindi)." }
+    ],
+    "darshanTimings": {
+      "morning": "6:00 AM - 12:00 PM",
+      "evening": "12:00 PM - 6:00 PM",
+      "note": "Tickets can be booked online at ASI portal."
+    },
+    "festivals": [
+      { "name": "Konark Dance Festival", "date": "December 1-5", "description": "A world-renowned classical dance festival showcasing Odissi, Kathak, and Bharatanatyam against the illuminated temple backdrop." },
+      { "name": "Magha Saptami (Chandrabhaga Mela)", "date": "February", "description": "Devotees take a holy dip in the Chandrabhaga River and watch the sunrise." }
+    ],
+    "dressCode": "Decent, respectful casual attire. No special restrictions, but modest wear is advised as it is a heritage sanctuary.",
+    "safetyRules": [
+      "Avoid climbing on the ancient stone wheels or railings.",
+      "Hire only government-registered guides.",
+      "Use sunscreens and carry umbrellas during summer."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-6758-236822",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3744.812239460295!2d86.09445347600868!3d19.887515177636187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a19000000000001%3A0xe543c748c9df1fb8!2sKonark%20Sun%20Temple!5e0!3m2!1sen!2sin!4v1716800000008!5m2!1sen!2sin",
+    "youtubeId": "hXy-D1e2tV8",
+    "mantra": {
+      "text": "Om Suryaya Namaha | Om Hraam Hreem Hroum Sah Suryaya Namah ||",
+      "translation": "Salutations to the Sun God. Om, I bow to the source of light and energy.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["OTDC Panthanivas Konark", "Lotus Resort Konark", "Mayfair Waves Puri (35 km)"],
+      "transport": ["Puri Railway Station (35 km away)", "Bhubaneswar Airport (64 km away)", "Direct OTDC tourist buses from Bhubaneswar and Puri"]
+    }
+  },
+  {
+    "id": "brihadeeswarar",
+    "name": "Brihadeeswarar Temple",
+    "state": "Tamil Nadu",
+    "city": "Thanjavur",
+    "deity": "Shiva",
+    "religion": "Hinduism",
+    "image": "https://images.unsplash.com/photo-1601574901248-9c872ecd27bd?auto=format&fit=crop&q=80&w=800",
+    "history": "Brihadeeswarar Temple, also known as Rajarajeswaram or the Big Temple, is a massive Chola temple dedicated to Lord Shiva in Thanjavur, Tamil Nadu. Built by Emperor Rajaraja Chola I between 1003 and 1010 CE, it is one of the largest and most architecturally advanced granite temples in the world. The temple tower (Vimana) stands at 66 meters high, and its apex dome is carved out of a single granite stone weighing 80 tons, hauled up a 6-mile earth ramp. It represents the height of Chola artistic and architectural achievement, featuring a giant Nandi bull carved out of a single monolithic stone.",
+    "significance": "A UNESCO World Heritage Site ('Great Living Chola Temples'). The Vimana is designed so that its shadow never falls on the ground at noon during any season.",
+    "famousPrasad": "Panchamirtham, Laddu, Rice offerings, Coconut and beetle leaves.",
+    "famousCrafts": "Thanjavur Dancing Dolls (Talaiaati Bommai), Tanjore Gold Foil Paintings, brass plates, Veena musical instruments.",
+    "famousCuisine": "Tanjore Biryani, Kumbakonam Degree Coffee, Sambar Sadham, Adhirasam sweet.",
+    "rituals": [
+      { "name": "Kala Santhi Pooja", "time": "8:30 AM - 9:30 AM", "description": "Morning rituals with chanting and offering of rice to the giant Shiva Lingam." },
+      { "name": "Sayarakshai Pooja", "time": "6:00 PM - 7:00 PM", "description": "Evening offerings with oil lamps and traditional instruments." }
+    ],
+    "darshanTimings": {
+      "morning": "6:00 AM - 12:30 PM",
+      "evening": "4:00 PM - 9:00 PM",
+      "note": "Special queue tickets are not needed; entry is free and comfortable."
+    },
+    "festivals": [
+      { "name": "Rajaraja Chola Satabhisha", "date": "October/November", "description": "Celebration of the birth star of Emperor Rajaraja Chola with grand music, dance, and chanting." },
+      { "name": "Maha Shivaratri", "date": "February/March", "description": "The temple holds night-long musical concerts and classical dance tributes (Brahan Natyanjali)." }
+    ],
+    "dressCode": "Traditional modest dress. Men must wear pants or dhoti; women must wear sarees, half-sarees, or salwar suit with dupatta. Shorts and lungis are not allowed.",
+    "safetyRules": [
+      "Keep the historic lawn clean and do not litter.",
+      "Photography is allowed in the courtyard, but strictly prohibited inside the inner sanctum.",
+      "Footwear must be deposited at the free counter before entering the stone platform."
+    ],
+    "lockerAvailable": true,
+    "shoeStand": true,
+    "helpline": "+91-4362-230325",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3920.812239460295!2d79.13245347600868!3d10.782515177636187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baab8c000000001%3A0xe543c748c9df1fb8!2sBrihadeeswarar%20Temple!5e0!3m2!1sen!2sin!4v1716800000009!5m2!1sen!2sin",
+    "youtubeId": "WlywO7wD3n0",
+    "mantra": {
+      "text": "Om Namah Shivaya | Om Tatpurushaya Vidmahe Mahadevaya Dheemahi Tanno Rudrah Prachodayat ||",
+      "translation": "Om, salutations to Shiva. We meditate upon the Supreme Being Mahadeva, may that Lord Rudra guide and enlighten us.",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    "nearbyFacilities": {
+      "hotels": ["Svatma Heritage Hotel Thanjavur", "Great Trails River View resort", "Hotel Sangam"],
+      "transport": ["Thanjavur Junction Railway Station (2 km away)", "Tiruchirappalli International Airport (58 km away)", "Local auto-rickshaws and state buses"]
+    }
+  }
+]

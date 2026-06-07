@@ -1,0 +1,15 @@
+[
+  {
+    "id": "1",
+    "name": "Stambheshwar Mahadev Temple",
+    "state": "Gujarat",
+    "city": "Kavi Kamboi",
+    "deity": "Shiva",
+    "image": "https://images.unsplash.com/photo-1545128485-c400e7702796?auto=format&fit=crop&q=80&w=800",
+    "history": "Known as the disappearing temple of India, Stambheshwar Mahadev is located in the small town of Kavi Kamboi in Gujarat. The temple is situated in the Bay of Khambhat and gets fully submerged in the Arabian Sea during high tides, reappearing completely as the tide recedes. Devotees gather daily to witness this natural phenomenon.",
+    "contributorName": "Ramesh Kumar Patel",
+    "contributorEmail": "ramesh.patel@example.com",
+    "approved": true,
+    "submittedAt": "2026-05-27T08:00:00.000Z"
+  }
+]
