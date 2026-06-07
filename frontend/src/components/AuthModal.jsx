@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+gitimport React, { useState } from 'react';
 import { translations } from '../i18n';
 import { firebaseAuth } from '../firebase';
 
